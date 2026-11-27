@@ -1,0 +1,28 @@
+[
+  {
+    "claim_id": "CLM-1001",
+    "claimant": "Ravi Kumar",
+    "policy_start": "2026-09-20",
+    "incident_date": "2026-10-05",
+    "reported_date": "2026-11-10",
+    "claim_type": "Auto",
+    "amount": 480000,
+    "policy_limit": 500000,
+    "prior_claims": 3,
+    "police_report": false,
+    "description": "Car was damaged in an accident near Gachibowli. Total loss. Other vehicle fled. No witnesses."
+  },
+  {
+    "claim_id": "CLM-1002",
+    "claimant": "Anita Sharma",
+    "policy_start": "2022-03-01",
+    "incident_date": "2026-11-02",
+    "reported_date": "2026-11-03",
+    "claim_type": "Health",
+    "amount": 45000,
+    "policy_limit": 500000,
+    "prior_claims": 0,
+    "police_report": true,
+    "description": "Hospitalised for 3 days with viral fever and dehydration at Apollo Hospital. Bills and discharge summary attached."
+  }
+]
